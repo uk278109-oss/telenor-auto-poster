@@ -1,30 +1,30 @@
 {
-  "date": "November 28, 2026",
+  "date": "November 29, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which winter accessory keeps your hands warm?",
-      "answer": "Mittens"
+      "question": "Which padded outer garment traps warmth around your body?",
+      "answer": "Puffer jacket"
     },
     {
       "number": 2,
-      "question": "Which knitted item helps keep your head warm outdoors?",
-      "answer": "Woollen hat"
+      "question": "Which bedding item adds warmth on a cold night?",
+      "answer": "Blanket"
     },
     {
       "number": 3,
-      "question": "Which clothing item wraps around your neck for warmth?",
-      "answer": "Scarf"
+      "question": "Which winter accessory covers your ears?",
+      "answer": "Earmuffs"
     },
     {
       "number": 4,
-      "question": "Which outer layer helps keep rain off your clothes?",
-      "answer": "Raincoat"
+      "question": "Which item keeps feet warm inside winter shoes?",
+      "answer": "Wool socks"
     },
     {
       "number": 5,
-      "question": "Which footwear helps keep feet dry in snow?",
-      "answer": "Snow boots"
+      "question": "Which item helps dry your body after getting wet in winter?",
+      "answer": "Towel"
     }
   ]
 }
