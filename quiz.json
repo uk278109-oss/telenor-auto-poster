@@ -1,30 +1,30 @@
 {
-  "date": "November 30, 2026",
+  "date": "December 1, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which appliance should run outdoors, far from doors and windows?",
-      "answer": "Generator"
+      "question": "What should be kept away from a portable heater?",
+      "answer": "Curtains"
     },
     {
       "number": 2,
-      "question": "Which portable device can recharge your phone during a power cut?",
-      "answer": "Power bank"
+      "question": "Which tool helps clear snow from a path?",
+      "answer": "Snow shovel"
     },
     {
       "number": 3,
-      "question": "Which device provides light during a winter power cut without a flame?",
-      "answer": "Torch"
+      "question": "Which eyewear shields your eyes from wind and snow while skiing?",
+      "answer": "Ski Goggles"
     },
     {
       "number": 4,
-      "question": "Which wall-mounted heater commonly warms a room in winter?",
-      "answer": "Radiator"
+      "question": "Which car parts sweep rain from the windscreen?",
+      "answer": "Wipers"
     },
     {
       "number": 5,
-      "question": "Which appliance heats water for winter tea without using a stove?",
-      "answer": "Electric kettle"
+      "question": "Which car parts need good tread for grip on wet roads?",
+      "answer": "Tyres"
     }
   ]
 }
