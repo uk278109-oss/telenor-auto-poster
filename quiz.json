@@ -1,30 +1,30 @@
 {
-  "date": "December 1, 2026",
+  "date": "December 2, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "What should be kept away from a portable heater?",
-      "answer": "Curtains"
+      "question": "Which car light setting is generally better than high beams in fog?",
+      "answer": "Low beams"
     },
     {
       "number": 2,
-      "question": "Which tool helps clear snow from a path?",
-      "answer": "Snow shovel"
+      "question": "Which item should every passenger fasten before a winter road trip?",
+      "answer": "Seat belt"
     },
     {
       "number": 3,
-      "question": "Which eyewear shields your eyes from wind and snow while skiing?",
-      "answer": "Ski Goggles"
+      "question": "Which device helps you hear weather updates when mains power fails?",
+      "answer": "Battery radio"
     },
     {
       "number": 4,
-      "question": "Which car parts sweep rain from the windscreen?",
-      "answer": "Wipers"
+      "question": "Which car kit holds bandages and other basic injury supplies?",
+      "answer": "First-aid kit"
     },
     {
       "number": 5,
-      "question": "Which car parts need good tread for grip on wet roads?",
-      "answer": "Tyres"
+      "question": "Which item helps keep a hot drink warm on a winter journey?",
+      "answer": "Thermos"
     }
   ]
 }
