@@ -1,30 +1,30 @@
 {
-  "date": "December 3, 2026",
+  "date": "December 4, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which eyewear reduces glare from bright sunlight on snow?",
-      "answer": "Sunglasses"
+      "question": "Which insulated covering helps reduce heat loss from water pipes?",
+      "answer": "Pipe insulation"
     },
     {
       "number": 2,
-      "question": "Which product protects exposed skin from UV rays, even in winter?",
-      "answer": "Sunscreen"
+      "question": "Which covered item carries spare dry clothes on a winter outing?",
+      "answer": "Backpack"
     },
     {
       "number": 3,
-      "question": "Which small product helps protect dry lips?",
-      "answer": "Lip balm"
+      "question": "Which device measures the air temperature?",
+      "answer": "Thermometer"
     },
     {
       "number": 4,
-      "question": "Which product helps protect dry skin from losing moisture?",
-      "answer": "Moisturiser"
+      "question": "Which warm, savoury dish is often served in a bowl on a cold day?",
+      "answer": "Soup"
     },
     {
       "number": 5,
-      "question": "Which drink helps replace fluids even when you feel less thirsty in winter?",
-      "answer": "Water"
+      "question": "Which home feature lets fireplace smoke escape outside?",
+      "answer": "Chimney"
     }
   ]
 }
