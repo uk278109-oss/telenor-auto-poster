@@ -1,30 +1,30 @@
 {
-  "date": "December 2, 2026",
+  "date": "December 3, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which car light setting is generally better than high beams in fog?",
-      "answer": "Low beams"
+      "question": "Which eyewear reduces glare from bright sunlight on snow?",
+      "answer": "Sunglasses"
     },
     {
       "number": 2,
-      "question": "Which item should every passenger fasten before a winter road trip?",
-      "answer": "Seat belt"
+      "question": "Which product protects exposed skin from UV rays, even in winter?",
+      "answer": "Sunscreen"
     },
     {
       "number": 3,
-      "question": "Which device helps you hear weather updates when mains power fails?",
-      "answer": "Battery radio"
+      "question": "Which small product helps protect dry lips?",
+      "answer": "Lip balm"
     },
     {
       "number": 4,
-      "question": "Which car kit holds bandages and other basic injury supplies?",
-      "answer": "First-aid kit"
+      "question": "Which product helps protect dry skin from losing moisture?",
+      "answer": "Moisturiser"
     },
     {
       "number": 5,
-      "question": "Which item helps keep a hot drink warm on a winter journey?",
-      "answer": "Thermos"
+      "question": "Which drink helps replace fluids even when you feel less thirsty in winter?",
+      "answer": "Water"
     }
   ]
 }
