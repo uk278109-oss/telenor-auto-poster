@@ -1,30 +1,30 @@
 {
-  "date": "December 5, 2026",
+  "date": "December 6, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which product should you use with water to wash your hands?",
-      "answer": "Soap"
+      "question": "Which device is commonly used to check body temperature?",
+      "answer": "Thermometer"
     },
     {
       "number": 2,
-      "question": "Which product is designed to clean teeth and usually contains fluoride?",
-      "answer": "Toothpaste"
+      "question": "Which professional checks teeth and gums?",
+      "answer": "Dentist"
     },
     {
       "number": 3,
-      "question": "Which item cleans between teeth where a brush may not reach?",
-      "answer": "Dental floss"
+      "question": "Which healthcare professional dispenses medicines and advises on their use?",
+      "answer": "Pharmacist"
     },
     {
       "number": 4,
-      "question": "Which small disposable item can catch a sneeze before going in the bin?",
-      "answer": "Tissue"
+      "question": "Which container keeps medicines out of children's reach when locked?",
+      "answer": "Locked cabinet"
     },
     {
       "number": 5,
-      "question": "Which item should cover both your nose and mouth when worn?",
-      "answer": "Face mask"
+      "question": "Which headwear protects a cyclist's head in a crash?",
+      "answer": "Helmet"
     }
   ]
 }
