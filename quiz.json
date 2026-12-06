@@ -1,30 +1,30 @@
 {
-  "date": "December 6, 2026",
+  "date": "December 7, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which device is commonly used to check body temperature?",
-      "answer": "Thermometer"
+      "question": "Which item gives flotation support on a boat?",
+      "answer": "Life jacket"
     },
     {
       "number": 2,
-      "question": "Which professional checks teeth and gums?",
-      "answer": "Dentist"
+      "question": "Which footwear helps protect workers' toes from falling objects?",
+      "answer": "Safety boots"
     },
     {
       "number": 3,
-      "question": "Which healthcare professional dispenses medicines and advises on their use?",
-      "answer": "Pharmacist"
+      "question": "Which bright garment makes a roadside worker easier to see?",
+      "answer": "Reflective vest"
     },
     {
       "number": 4,
-      "question": "Which container keeps medicines out of children's reach when locked?",
-      "answer": "Locked cabinet"
+      "question": "Which item protects hearing in a noisy workplace?",
+      "answer": "Ear defenders"
     },
     {
       "number": 5,
-      "question": "Which headwear protects a cyclist's head in a crash?",
-      "answer": "Helmet"
+      "question": "Which protective item helps shield eyes from flying fragments?",
+      "answer": "Safety goggles"
     }
   ]
 }
