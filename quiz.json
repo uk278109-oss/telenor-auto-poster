@@ -1,30 +1,30 @@
 {
-  "date": "December 7, 2026",
+  "date": "December 8, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which item gives flotation support on a boat?",
-      "answer": "Life jacket"
+      "question": "Which striped road marking identifies a pedestrian crossing?",
+      "answer": "Zebra crossing"
     },
     {
       "number": 2,
-      "question": "Which footwear helps protect workers' toes from falling objects?",
-      "answer": "Safety boots"
+      "question": "Which road signal tells drivers to stop?",
+      "answer": "Red light"
     },
     {
       "number": 3,
-      "question": "Which bright garment makes a roadside worker easier to see?",
-      "answer": "Reflective vest"
+      "question": "Which tool is safer than a chair for reaching a high shelf?",
+      "answer": "Stepladder"
     },
     {
       "number": 4,
-      "question": "Which item protects hearing in a noisy workplace?",
-      "answer": "Ear defenders"
+      "question": "Which reusable gloves help protect hands while washing dishes?",
+      "answer": "Rubber gloves"
     },
     {
       "number": 5,
-      "question": "Which protective item helps shield eyes from flying fragments?",
-      "answer": "Safety goggles"
+      "question": "Which rail offers support while using stairs?",
+      "answer": "Handrail"
     }
   ]
 }
