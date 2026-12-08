@@ -1,30 +1,30 @@
 {
-  "date": "December 8, 2026",
+  "date": "December 9, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which striped road marking identifies a pedestrian crossing?",
-      "answer": "Zebra crossing"
+      "question": "Which kitchen item protects hands when lifting a hot oven tray?",
+      "answer": "Oven gloves"
     },
     {
       "number": 2,
-      "question": "Which road signal tells drivers to stop?",
-      "answer": "Red light"
+      "question": "Which appliance keeps perishable food cold?",
+      "answer": "Refrigerator"
     },
     {
       "number": 3,
-      "question": "Which tool is safer than a chair for reaching a high shelf?",
-      "answer": "Stepladder"
+      "question": "Which kitchen tool checks whether food has reached a safe temperature?",
+      "answer": "Thermometer"
     },
     {
       "number": 4,
-      "question": "Which reusable gloves help protect hands while washing dishes?",
-      "answer": "Rubber gloves"
+      "question": "Which surface should be separate for raw meat and ready-to-eat food?",
+      "answer": "Chopping board"
     },
     {
       "number": 5,
-      "question": "Which rail offers support while using stairs?",
-      "answer": "Handrail"
+      "question": "Which container protects stored food from dirt and pests?",
+      "answer": "Lidded box"
     }
   ]
 }
