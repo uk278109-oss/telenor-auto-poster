@@ -1,30 +1,30 @@
 {
-  "date": "December 9, 2026",
+  "date": "December 10, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which kitchen item protects hands when lifting a hot oven tray?",
-      "answer": "Oven gloves"
+      "question": "Which container safely holds household rubbish until collection?",
+      "answer": "Rubbish bin"
     },
     {
       "number": 2,
-      "question": "Which appliance keeps perishable food cold?",
-      "answer": "Refrigerator"
+      "question": "Which item should be used to collect broken glass instead of bare hands?",
+      "answer": "Dustpan"
     },
     {
       "number": 3,
-      "question": "Which kitchen tool checks whether food has reached a safe temperature?",
-      "answer": "Thermometer"
+      "question": "Which cleaning tool helps remove a spilled drink from the floor?",
+      "answer": "Mop"
     },
     {
       "number": 4,
-      "question": "Which surface should be separate for raw meat and ready-to-eat food?",
-      "answer": "Chopping board"
+      "question": "Which dressing is used to cover a small cut?",
+      "answer": "Plaster"
     },
     {
       "number": 5,
-      "question": "Which container protects stored food from dirt and pests?",
-      "answer": "Lidded box"
+      "question": "Which kitchen fitting provides running water for cooling a minor burn?",
+      "answer": "Tap"
     }
   ]
 }
