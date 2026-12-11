@@ -1,30 +1,30 @@
 {
-  "date": "December 10, 2026",
+  "date": "December 11, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which container safely holds household rubbish until collection?",
-      "answer": "Rubbish bin"
+      "question": "Which room furnishing supports your back while sitting at a desk?",
+      "answer": "Office chair"
     },
     {
       "number": 2,
-      "question": "Which item should be used to collect broken glass instead of bare hands?",
-      "answer": "Dustpan"
+      "question": "Which leafy vegetable is commonly used in salads?",
+      "answer": "Lettuce"
     },
     {
       "number": 3,
-      "question": "Which cleaning tool helps remove a spilled drink from the floor?",
-      "answer": "Mop"
+      "question": "Which fruit is a familiar source of vitamin C?",
+      "answer": "Orange"
     },
     {
       "number": 4,
-      "question": "Which dressing is used to cover a small cut?",
-      "answer": "Plaster"
+      "question": "Which everyday activity uses your legs and supports physical fitness?",
+      "answer": "Walking"
     },
     {
       "number": 5,
-      "question": "Which kitchen fitting provides running water for cooling a minor burn?",
-      "answer": "Tap"
+      "question": "Which portable canopy helps keep rain off you while walking?",
+      "answer": "Umbrella"
     }
   ]
 }
