@@ -1,30 +1,30 @@
 {
-  "date": "December 11, 2026",
+  "date": "December 12, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which room furnishing supports your back while sitting at a desk?",
-      "answer": "Office chair"
+      "question": "Which hot drink is a familiar guest-welcome drink in Pakistan?",
+      "answer": "Chai"
     },
     {
       "number": 2,
-      "question": "Which leafy vegetable is commonly used in salads?",
-      "answer": "Lettuce"
+      "question": "Which fried triangular snack often appears with evening chai?",
+      "answer": "Samosa"
     },
     {
       "number": 3,
-      "question": "Which fruit is a familiar source of vitamin C?",
-      "answer": "Orange"
+      "question": "Which sweet is orange and eaten with milk?",
+      "answer": "Jalebi"
     },
     {
       "number": 4,
-      "question": "Which everyday activity uses your legs and supports physical fitness?",
-      "answer": "Walking"
+      "question": "Which round bread is commonly cooked on a tawa at home?",
+      "answer": "Roti"
     },
     {
       "number": 5,
-      "question": "Which portable canopy helps keep rain off you while walking?",
-      "answer": "Umbrella"
+      "question": "Which layered flatbread is a popular Pakistani breakfast choice?",
+      "answer": "Paratha"
     }
   ]
 }
