@@ -1,30 +1,30 @@
 {
-  "date": "December 13, 2026",
+  "date": "December 14, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which bread is traditionally baked in a tandoor and served with curries?",
-      "answer": "Naan"
+      "question": "Which kebab is shaped around a long skewer?",
+      "answer": "Seekh kebab"
     },
     {
       "number": 2,
-      "question": "Which Lahore mosque is famous for its red sandstone and vast courtyard?",
-      "answer": "Badshahi Mosque"
+      "question": "Which snack uses crisp hollow shells filled with tangy water?",
+      "answer": "Gol gappay"
     },
     {
       "number": 3,
-      "question": "Which summer fruit has Pakistani varieties called Chaunsa and Sindhri?",
-      "answer": "Mango"
+      "question": "Which crispy fritters are a familiar rainy-day snack with chai?",
+      "answer": "Pakoras"
     },
     {
       "number": 4,
-      "question": "Which spicy rice dish often starts a debate about adding potatoes?",
-      "answer": "Biryani"
+      "question": "Which tangy preserve is often served alongside paratha?",
+      "answer": "Achar"
     },
     {
       "number": 5,
-      "question": "Which flag is green with a star and crescent in the center?",
-      "answer": "Pakistani flag"
+      "question": "Which yoghurt side dish often accompanies spicy rice?",
+      "answer": "Raita"
     }
   ]
 }
