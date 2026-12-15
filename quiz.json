@@ -1,30 +1,30 @@
 {
-  "date": "December 14, 2026",
+  "date": "December 15, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which kebab is shaped around a long skewer?",
-      "answer": "Seekh kebab"
+      "question": "Which flat pan is traditionally used to cook roti?",
+      "answer": "Tawa"
     },
     {
       "number": 2,
-      "question": "Which snack uses crisp hollow shells filled with tangy water?",
-      "answer": "Gol gappay"
+      "question": "Which yoghurt-based drink can be sweet or salty?",
+      "answer": "Lassi"
     },
     {
       "number": 3,
-      "question": "Which crispy fritters are a familiar rainy-day snack with chai?",
-      "answer": "Pakoras"
+      "question": "Which sweet treat is commonly scooped into a cone on a hot day?",
+      "answer": "Ice cream"
     },
     {
       "number": 4,
-      "question": "Which tangy preserve is often served alongside paratha?",
-      "answer": "Achar"
+      "question": "Which material is traditionally used to make a water-cooling matka?",
+      "answer": "Clay"
     },
     {
       "number": 5,
-      "question": "Which yoghurt side dish often accompanies spicy rice?",
-      "answer": "Raita"
+      "question": "Which green mango drink is a familiar summer cooler?",
+      "answer": "Aam panna"
     }
   ]
 }
