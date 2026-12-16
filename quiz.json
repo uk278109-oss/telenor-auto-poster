@@ -1,30 +1,30 @@
 {
-  "date": "December 15, 2026",
+  "date": "December 16, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which flat pan is traditionally used to cook roti?",
-      "answer": "Tawa"
+      "question": "Which light scarf is often worn with a shalwar kameez?",
+      "answer": "Dupatta"
     },
     {
       "number": 2,
-      "question": "Which yoghurt-based drink can be sweet or salty?",
-      "answer": "Lassi"
+      "question": "Which traditional outfit pairs a long shirt with loose trousers?",
+      "answer": "Shalwar kameez"
     },
     {
       "number": 3,
-      "question": "Which sweet treat is commonly scooped into a cone on a hot day?",
-      "answer": "Ice cream"
+      "question": "Which ceiling-mounted appliance moves air around on a hot afternoon?",
+      "answer": "Ceiling fan"
     },
     {
       "number": 4,
-      "question": "Which material is traditionally used to make a water-cooling matka?",
-      "answer": "Clay"
+      "question": "Which woven bed is a familiar sight in courtyards and villages?",
+      "answer": "Charpai"
     },
     {
       "number": 5,
-      "question": "Which green mango drink is a familiar summer cooler?",
-      "answer": "Aam panna"
+      "question": "Which game uses a shuttlecock in many evening courtyard matches?",
+      "answer": "Badminton"
     }
   ]
 }
