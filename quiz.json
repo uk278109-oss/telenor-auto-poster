@@ -1,30 +1,30 @@
 {
-  "date": "December 16, 2026",
+  "date": "December 17, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which light scarf is often worn with a shalwar kameez?",
-      "answer": "Dupatta"
+      "question": "Which traditional footwear is known for colourful stitching and a flat sole?",
+      "answer": "Khussa"
     },
     {
       "number": 2,
-      "question": "Which traditional outfit pairs a long shirt with loose trousers?",
-      "answer": "Shalwar kameez"
+      "question": "Which cap is strongly associated with Sindhi cultural dress?",
+      "answer": "Sindhi topi"
     },
     {
       "number": 3,
-      "question": "Which ceiling-mounted appliance moves air around on a hot afternoon?",
-      "answer": "Ceiling fan"
+      "question": "Which colourful wrist accessories are often bought before Eid?",
+      "answer": "Bangles"
     },
     {
       "number": 4,
-      "question": "Which woven bed is a familiar sight in courtyards and villages?",
-      "answer": "Charpai"
+      "question": "Which paste is used to make decorative patterns on hands before Eid?",
+      "answer": "Mehndi"
     },
     {
       "number": 5,
-      "question": "Which game uses a shuttlecock in many evening courtyard matches?",
-      "answer": "Badminton"
+      "question": "Which dense milk-based frozen dessert made with khoya is a familiar Pakistani summer treat?",
+      "answer": "Kulfi"
     }
   ]
 }
