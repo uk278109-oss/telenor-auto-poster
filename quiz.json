@@ -1,30 +1,30 @@
 {
-  "date": "December 18, 2026",
+  "date": "December 19, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which fruit is traditionally used by many Muslims to break a fast?",
-      "answer": "Date"
+      "question": "What can pull an iron nail towards itself without touching it?",
+      "answer": "Magnet"
     },
     {
       "number": 2,
-      "question": "Which sport often turns a quiet Pakistani street into a playing field?",
-      "answer": "Cricket"
+      "question": "Which uncoated steel item is usually attracted to a magnet?",
+      "answer": "Paper clip"
     },
     {
       "number": 3,
-      "question": "Which small vehicle is famous for weaving through city traffic on three wheels?",
-      "answer": "Rickshaw"
+      "question": "Which form of water usually floats in a glass of liquid water?",
+      "answer": "Ice"
     },
     {
       "number": 4,
-      "question": "Which Pakistani vehicles are famous for elaborate painted decoration?",
-      "answer": "Trucks"
+      "question": "Which ingredient dissolves when stirred into a glass of water?",
+      "answer": "Salt"
     },
     {
       "number": 5,
-      "question": "Which landmark is a popular backdrop for photos in Islamabad?",
-      "answer": "Faisal Mosque"
+      "question": "Which sweet ingredient dissolves when stirred into hot chai?",
+      "answer": "Sugar"
     }
   ]
 }
