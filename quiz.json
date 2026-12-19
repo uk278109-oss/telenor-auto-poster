@@ -1,30 +1,30 @@
 {
-  "date": "December 19, 2026",
+  "date": "December 20, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "What can pull an iron nail towards itself without touching it?",
-      "answer": "Magnet"
+      "question": "Which kitchen liquid usually forms a layer above water instead of mixing with it?",
+      "answer": "Cooking oil"
     },
     {
       "number": 2,
-      "question": "Which uncoated steel item is usually attracted to a magnet?",
-      "answer": "Paper clip"
+      "question": "Which item soaks up water through lots of tiny holes?",
+      "answer": "Sponge"
     },
     {
       "number": 3,
-      "question": "Which form of water usually floats in a glass of liquid water?",
-      "answer": "Ice"
+      "question": "Which material lets you see clearly through an ordinary window?",
+      "answer": "Glass"
     },
     {
       "number": 4,
-      "question": "Which ingredient dissolves when stirred into a glass of water?",
-      "answer": "Salt"
+      "question": "Which material makes a pan handle that conducts heat poorly?",
+      "answer": "Wood"
     },
     {
       "number": 5,
-      "question": "Which sweet ingredient dissolves when stirred into hot chai?",
-      "answer": "Sugar"
+      "question": "Which reddish metal is widely used inside electrical wires?",
+      "answer": "Copper"
     }
   ]
 }
