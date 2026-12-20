@@ -1,30 +1,30 @@
 {
-  "date": "December 20, 2026",
+  "date": "December 21, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which kitchen liquid usually forms a layer above water instead of mixing with it?",
-      "answer": "Cooking oil"
+      "question": "Which stretchy material is used to insulate many electrical wires?",
+      "answer": "Rubber"
     },
     {
       "number": 2,
-      "question": "Which item soaks up water through lots of tiny holes?",
-      "answer": "Sponge"
+      "question": "What burns a wick to give off both heat and light?",
+      "answer": "Candle"
     },
     {
       "number": 3,
-      "question": "Which material lets you see clearly through an ordinary window?",
-      "answer": "Glass"
+      "question": "Which bulb type is known for high energy efficiency and stands for light-emitting diode?",
+      "answer": "LED bulb"
     },
     {
       "number": 4,
-      "question": "Which material makes a pan handle that conducts heat poorly?",
-      "answer": "Wood"
+      "question": "What is Earth’s main natural source of heat and light?",
+      "answer": "Sun"
     },
     {
       "number": 5,
-      "question": "Which reddish metal is widely used inside electrical wires?",
-      "answer": "Copper"
+      "question": "Which object shines at night by reflecting sunlight rather than making its own light?",
+      "answer": "Moon"
     }
   ]
 }
