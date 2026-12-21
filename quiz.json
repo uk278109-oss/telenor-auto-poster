@@ -1,30 +1,30 @@
 {
-  "date": "December 21, 2026",
+  "date": "December 22, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which stretchy material is used to insulate many electrical wires?",
-      "answer": "Rubber"
+      "question": "Which object uses a reflective surface to bounce light back?",
+      "answer": "Mirror"
     },
     {
       "number": 2,
-      "question": "What burns a wick to give off both heat and light?",
-      "answer": "Candle"
+      "question": "Which hand-held lens makes small print look larger?",
+      "answer": "Magnifier"
     },
     {
       "number": 3,
-      "question": "Which bulb type is known for high energy efficiency and stands for light-emitting diode?",
-      "answer": "LED bulb"
+      "question": "Which clear glass object can split white light into different colours?",
+      "answer": "Prism"
     },
     {
       "number": 4,
-      "question": "What is Earth’s main natural source of heat and light?",
-      "answer": "Sun"
+      "question": "What colourful arc forms when sunlight passes through raindrops?",
+      "answer": "Rainbow"
     },
     {
       "number": 5,
-      "question": "Which object shines at night by reflecting sunlight rather than making its own light?",
-      "answer": "Moon"
+      "question": "What dark shape forms when an object blocks light?",
+      "answer": "Shadow"
     }
   ]
 }
