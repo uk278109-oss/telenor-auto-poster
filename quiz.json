@@ -1,30 +1,30 @@
 {
-  "date": "December 22, 2026",
+  "date": "December 23, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which object uses a reflective surface to bounce light back?",
-      "answer": "Mirror"
+      "question": "Which instrument makes sound when its strings vibrate?",
+      "answer": "Guitar"
     },
     {
       "number": 2,
-      "question": "Which hand-held lens makes small print look larger?",
-      "answer": "Magnifier"
+      "question": "Which instrument makes sound when its stretched skin is struck?",
+      "answer": "Drum"
     },
     {
       "number": 3,
-      "question": "Which clear glass object can split white light into different colours?",
-      "answer": "Prism"
+      "question": "Which metal object rings when struck?",
+      "answer": "Bell"
     },
     {
       "number": 4,
-      "question": "What colourful arc forms when sunlight passes through raindrops?",
-      "answer": "Rainbow"
+      "question": "Which small object makes a sharp sound when you blow air through it?",
+      "answer": "Whistle"
     },
     {
       "number": 5,
-      "question": "What dark shape forms when an object blocks light?",
-      "answer": "Shadow"
+      "question": "Which object stores chemical energy to power a torch?",
+      "answer": "Battery"
     }
   ]
 }
