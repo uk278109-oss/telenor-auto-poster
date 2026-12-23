@@ -1,30 +1,30 @@
 {
-  "date": "December 23, 2026",
+  "date": "December 24, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which instrument makes sound when its strings vibrate?",
-      "answer": "Guitar"
+      "question": "Which rooftop device works best in sunlight and produces less power in shade?",
+      "answer": "Solar panel"
     },
     {
       "number": 2,
-      "question": "Which instrument makes sound when its stretched skin is struck?",
-      "answer": "Drum"
+      "question": "Which machine turns the movement of wind into electricity?",
+      "answer": "Wind turbine"
     },
     {
       "number": 3,
-      "question": "Which metal object rings when struck?",
-      "answer": "Bell"
+      "question": "Which wheel can be turned by flowing water?",
+      "answer": "Waterwheel"
     },
     {
       "number": 4,
-      "question": "Which small object makes a sharp sound when you blow air through it?",
-      "answer": "Whistle"
+      "question": "Which simple machine uses a grooved wheel and a rope to lift a load?",
+      "answer": "Pulley"
     },
     {
       "number": 5,
-      "question": "Which object stores chemical energy to power a torch?",
-      "answer": "Battery"
+      "question": "Which sloping surface helps move a load to a higher level?",
+      "answer": "Ramp"
     }
   ]
 }
