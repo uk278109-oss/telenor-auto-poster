@@ -1,30 +1,30 @@
 {
-  "date": "December 24, 2026",
+  "date": "December 25, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which rooftop device works best in sunlight and produces less power in shade?",
-      "answer": "Solar panel"
+      "question": "Which playground item works as a lever with a support in the middle?",
+      "answer": "Seesaw"
     },
     {
       "number": 2,
-      "question": "Which machine turns the movement of wind into electricity?",
-      "answer": "Wind turbine"
+      "question": "Which coiled object can stretch and return to its original shape?",
+      "answer": "Spring"
     },
     {
       "number": 3,
-      "question": "Which wheel can be turned by flowing water?",
-      "answer": "Waterwheel"
+      "question": "Which party item expands when filled with air?",
+      "answer": "Balloon"
     },
     {
       "number": 4,
-      "question": "Which simple machine uses a grooved wheel and a rope to lift a load?",
-      "answer": "Pulley"
+      "question": "Which floating sphere has a thin film of soapy water around air?",
+      "answer": "Soap bubble"
     },
     {
       "number": 5,
-      "question": "Which sloping surface helps move a load to a higher level?",
-      "answer": "Ramp"
+      "question": "What is a young plant that has just grown from a seed called?",
+      "answer": "Seedling"
     }
   ]
 }
