@@ -1,30 +1,30 @@
 {
-  "date": "December 25, 2026",
+  "date": "December 26, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which playground item works as a lever with a support in the middle?",
-      "answer": "Seesaw"
+      "question": "Which pocket-sized device combines calls, apps and a camera?",
+      "answer": "Smartphone"
     },
     {
       "number": 2,
-      "question": "Which coiled object can stretch and return to its original shape?",
-      "answer": "Spring"
+      "question": "Which flat portable device is usually larger than a phone and mainly uses touch?",
+      "answer": "Tablet"
     },
     {
       "number": 3,
-      "question": "Which party item expands when filled with air?",
-      "answer": "Balloon"
+      "question": "Which portable computer folds shut with its screen above its keyboard?",
+      "answer": "Laptop"
     },
     {
       "number": 4,
-      "question": "Which floating sphere has a thin film of soapy water around air?",
-      "answer": "Soap bubble"
+      "question": "Which computer part displays pictures but usually has no built-in keyboard?",
+      "answer": "Monitor"
     },
     {
       "number": 5,
-      "question": "What is a young plant that has just grown from a seed called?",
-      "answer": "Seedling"
+      "question": "Which phone surface responds directly to a tap or swipe?",
+      "answer": "Touchscreen"
     }
   ]
 }
