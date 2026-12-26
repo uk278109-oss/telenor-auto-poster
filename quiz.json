@@ -1,30 +1,30 @@
 {
-  "date": "December 26, 2026",
+  "date": "December 27, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which pocket-sized device combines calls, apps and a camera?",
-      "answer": "Smartphone"
+      "question": "What plugs into a socket to refill a phone battery?",
+      "answer": "Charger"
     },
     {
       "number": 2,
-      "question": "Which flat portable device is usually larger than a phone and mainly uses touch?",
-      "answer": "Tablet"
+      "question": "Which cable connects many phones to a charger or computer?",
+      "answer": "USB cable"
     },
     {
       "number": 3,
-      "question": "Which portable computer folds shut with its screen above its keyboard?",
-      "answer": "Laptop"
+      "question": "Which small storage stick plugs into a computer to carry files?",
+      "answer": "USB drive"
     },
     {
       "number": 4,
-      "question": "Which computer part displays pictures but usually has no built-in keyboard?",
-      "answer": "Monitor"
+      "question": "Which tiny removable card expands storage inside many phones?",
+      "answer": "Memory card"
     },
     {
       "number": 5,
-      "question": "Which phone surface responds directly to a tap or swipe?",
-      "answer": "Touchscreen"
+      "question": "Which home device shares the internet connection with phones over Wi-Fi?",
+      "answer": "Router"
     }
   ]
 }
