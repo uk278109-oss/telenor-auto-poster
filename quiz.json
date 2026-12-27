@@ -1,30 +1,30 @@
 {
-  "date": "December 27, 2026",
+  "date": "December 28, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "What plugs into a socket to refill a phone battery?",
-      "answer": "Charger"
+      "question": "Which audio accessory usually has two ear cups joined by a headband?",
+      "answer": "Headphones"
     },
     {
       "number": 2,
-      "question": "Which cable connects many phones to a charger or computer?",
-      "answer": "USB cable"
+      "question": "Which small audio devices fit directly in your ears?",
+      "answer": "Earbuds"
     },
     {
       "number": 3,
-      "question": "Which small storage stick plugs into a computer to carry files?",
-      "answer": "USB drive"
+      "question": "Which device plays sound aloud for people in a room?",
+      "answer": "Speaker"
     },
     {
       "number": 4,
-      "question": "Which tiny removable card expands storage inside many phones?",
-      "answer": "Memory card"
+      "question": "Which small camera is commonly placed above a computer screen for video calls?",
+      "answer": "Webcam"
     },
     {
       "number": 5,
-      "question": "Which home device shares the internet connection with phones over Wi-Fi?",
-      "answer": "Router"
+      "question": "Which ear-worn device combines headphones with a microphone for calls?",
+      "answer": "Headset"
     }
   ]
 }
