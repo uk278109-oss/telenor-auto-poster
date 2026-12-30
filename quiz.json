@@ -1,30 +1,30 @@
 {
-  "date": "December 29, 2026",
+  "date": "December 30, 2026",
   "quiz": [
     {
       "number": 1,
-      "question": "Which pen-shaped accessory can draw or write on a compatible screen?",
-      "answer": "Stylus"
+      "question": "Which flying device can take aerial photos using an onboard camera?",
+      "answer": "Drone"
     },
     {
       "number": 2,
-      "question": "Which wrist-worn device can show phone notifications and count steps?",
-      "answer": "Smartwatch"
+      "question": "Which hand-held device has buttons and joysticks for playing video games?",
+      "answer": "Game controller"
     },
     {
       "number": 3,
-      "question": "Which device changes television channels from across the room?",
-      "answer": "Remote control"
+      "question": "Which computer input device can be wired or wireless and has a scroll wheel?",
+      "answer": "Mouse"
     },
     {
       "number": 4,
-      "question": "Which screen is commonly used at home to watch news, dramas and cricket?",
-      "answer": "Television"
+      "question": "Which computer input device has a space bar and an Enter key?",
+      "answer": "Keyboard"
     },
     {
       "number": 5,
-      "question": "Which device records photographs using a lens and an electronic sensor?",
-      "answer": "Digital camera"
+      "question": "Which laptop surface lets you move the pointer with your finger?",
+      "answer": "Touchpad"
     }
   ]
 }
